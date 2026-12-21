@@ -1,0 +1,7 @@
+{
+  "version": "2.7",
+  "build": 19,
+  "releaseNotes": "新增 GitHub 更新检查和版本提示。",
+  "downloadPage": "https://github.com/a861046612-eng/luxing-meter-updates/releases/latest",
+  "forceUpdate": false
+}
