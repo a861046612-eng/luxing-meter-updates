@@ -1,7 +1,7 @@
 {
-  "version": "2.6",
-  "build": 18,
-  "releaseNotes": "亮色潮汐界面版本。",
+  "version": "2.7",
+  "build": 19,
+  "releaseNotes": "加入 GitHub 版本检查和更新提示。",
   "downloadPage": "https://github.com/a861046612-eng/luxing-meter-updates/releases/latest",
   "forceUpdate": false
 }
