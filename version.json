@@ -1,7 +1,7 @@
 {
-  "version": "2.8",
-  "build": 20,
-  "releaseNotes": "充电记录新增清空全部和单条左滑删除。",
+  "version": "2.9",
+  "build": 21,
+  "releaseNotes": "增强更新检查：新增手动检查、回到前台时重试，并显示检查结果。",
   "downloadPage": "https://github.com/a861046612-eng/luxing-meter-updates/releases/latest",
   "forceUpdate": false
 }
